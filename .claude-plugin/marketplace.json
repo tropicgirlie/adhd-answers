@@ -1,0 +1,13 @@
+{
+  "name": "adhd-answers",
+  "owner": {
+    "name": "Luana Micheau"
+  },
+  "plugins": [
+    {
+      "name": "adhd-answers",
+      "source": "./plugins/adhd-answers",
+      "description": "Answer-first replies for ADHD brains: the action on line one, numbered atomic steps, the next move in bold, zero filler."
+    }
+  ]
+}
